@@ -143,3 +143,14 @@ html,body{background:#FBE7ED}
 /* Version 8: pause the original hero animations until the fabric starts opening. */
 .intro-pending:not(.intro-names) .hero :is(.groom-name,.weds,.bride-name,.hero-kicker,.hero-intro,.hero-caption,.scroll-link,.corner){animation-play-state:paused}
 .intro-pending:not(.intro-names) .hero .petals i{animation-play-state:paused}
+
+
+/* Version 10 — a compact venue footer inside the existing ending scene. */
+.ending-venue{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;width:min(100%,380px);padding:3px 12px 8px;color:var(--accent)}
+.ending-venue .venue-pin{display:grid;place-items:center;width:32px;height:32px;animation:venue-pin-bob 3s ease-in-out infinite}
+.ending-venue .eyebrow{margin:0;font-size:.62rem;letter-spacing:.2em}
+.ending-venue h3{font:600 clamp(1.85rem,6vw,2.45rem)/1.1 var(--serif);margin:0;color:var(--accent)}
+.ending-venue .venue-address{font-size:1.08rem;line-height:1.3;margin:0;color:#85445D;overflow-wrap:anywhere}
+.ending-venue .venue-directions{margin-top:7px;min-height:44px;padding:10px 22px;letter-spacing:.08em}
+@keyframes venue-pin-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.ending-venue .venue-pin{animation:none}}
