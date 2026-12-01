@@ -42,3 +42,12 @@ JavaScript syntax checked with Node. A local Chromium preview using the availabl
 - All event details, the date reveal, mobile parallax, original ending couple and music are retained.
 
 Version 6 validation: Node syntax checks and an offline Chromium preview using the available older React runtime with a preview-only compatibility wrapper. Verified the embedded Ganesh image, date reveal open/close, six SVG-free cards, scroll parallax, original ending, absence of shake UI, and no horizontal overflow at 320, 390, 430, 768 and 1280px. The exact React 18/Vite build, live Google Fonts and physical-device rendering remain unverified.
+
+## Version 7 — realistic florals
+Version 6 layout, colors and features retained. Local transparent WebP corner bouquet, rose-and-jasmine garland and three petals replace the old floral SVG. Decorative images are hidden from assistive technology; animations pause offscreen and respect reduced-motion preferences. Celebration cards themselves remain illustration-free.
+
+## Version 8 — automatic cinematic entrance
+A full-viewport silk curtain opens automatically on initial page load (roughly 2.6–3.2 seconds once the app mounts), then is removed from the DOM. No opening button, no additional scroll section. The curtain uses one locally stored WebP fabric texture and the Version 7 floral asset. CSS transforms simulate fabric gathering; this is not a physics-based cloth simulation. The existing hero animations begin during the opening. Reduced-motion preferences skip the entrance; the overlay also fails open on a slow load. Direct section/hash links skip the intro to preserve their destination. Autoplay audio remains subject to browser policy.
+
+## Version 9 — smooth continuous curtain
+Replaced the multi-stage curtain keyframes with a single two-second transform per panel, using one easing curve. The overlay is removed when the curtain animation ends (with a fallback timeout). The existing hero, date reveal and all other features are unchanged. No opening button.

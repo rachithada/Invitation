@@ -97,3 +97,49 @@ html,body{background:#FBE7ED}
 .ending-scene{--paper:#F9DFE8;--accent:#A43D63}
 .music-control{background:#FFF3F6ef;border-color:#D99AB1}
 @media(max-width:700px){.couple-picture{width:min(320px,83vw);margin:3px auto 8px}.celebration-card{border-radius:13px 13px 7px 7px}}
+
+
+/* Version 7 — realistic transparent floral art. Layout and palette unchanged. */
+.scene>.flowers{inset:-12px 0;overflow:hidden;z-index:0;transform:translate3d(0,var(--parallax,0px),0)}
+.corner{width:clamp(120px,23vw,320px);opacity:.82;object-fit:contain;user-select:none}
+.top-left{top:0;left:-8px}.top-right{top:0;right:-8px}
+.bottom-left{bottom:0;left:-8px}.bottom-right{bottom:0;right:-8px}
+.hero .corner{width:clamp(165px,27vw,390px);opacity:.98}
+.hero .bottom-left,.hero .bottom-right{width:clamp(150px,24vw,340px)}
+.hero .flowers{z-index:1}.hero-content{z-index:2}.hero-frame{z-index:0}
+.garland{position:absolute;top:-14px;width:clamp(28px,5vw,62px);height:auto;transform-origin:50% 0;opacity:.88;animation:garland-sway 6.5s ease-in-out infinite;animation-play-state:paused}
+.garland-left{left:26%}.garland-right{right:26%;animation-delay:-2.8s;width:clamp(24px,4.5vw,56px)}
+.floral-active .garland{animation-play-state:running}
+@keyframes garland-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.hero .corner{animation:floral-entrance 1.7s ease-out both}
+@keyframes floral-entrance{from{opacity:0}to{opacity:.98}}
+.couple-scene .corner,.ending-scene .corner{width:clamp(105px,18vw,250px);opacity:.62}
+.countdown-scene .corner,.venue-scene .corner{width:clamp(100px,18vw,230px);opacity:.72}
+.celebrations-scene .heading-flowers{inset:0 0 auto;height:145px;transform:none;will-change:auto}
+.heading-flowers .corner{width:clamp(68px,13vw,165px);opacity:.72;top:0}
+.heading-flowers .top-left{left:-12px}.heading-flowers .top-right{right:-12px}
+.date-floral{width:82px;top:-3px;opacity:.96}
+.date-floral.left{left:-5px}.date-floral.right{right:-5px}
+.petals i{background:transparent url('/art/rose-petal-1.webp') center/contain no-repeat;border-radius:0;width:calc(var(--size)*1.25);height:calc(var(--size)*1.4);animation-play-state:paused}
+.petals i:nth-child(3n+2){background-image:url('/art/rose-petal-2.webp')}
+.petals i:nth-child(3n){background-image:url('/art/rose-petal-3.webp')}
+.floral-active .petals i{animation-play-state:running}
+.petals i:nth-child(5n){filter:blur(.7px)}
+.date-theatre .petals i{animation-name:theatre-petal;animation-duration:6s}
+@keyframes theatre-petal{0%{transform:translate(0,-10px) rotate(0);opacity:0}15%{opacity:.7}80%{opacity:.45}100%{transform:translate(30px,250px) rotate(280deg);opacity:0}}
+@media(max-width:700px){
+ .hero .corner{width:clamp(145px,49vw,210px);opacity:.98}
+ .hero .bottom-left,.hero .bottom-right{width:clamp(120px,43vw,180px)}
+ .garland-left{left:34%;width:26px}.garland-right{right:34%;width:22px}
+ .couple-scene .corner,.ending-scene .corner{width:29vw;opacity:.58}
+ .countdown-scene .corner,.venue-scene .corner{width:31vw;opacity:.65}
+ .heading-flowers .corner{width:clamp(57px,18vw,90px);opacity:.65}
+ .celebrations-scene .heading-flowers{height:112px}
+ .date-floral{width:64px}
+}
+@media(max-height:600px) and (max-width:700px){.hero .corner{width:36vw}.hero .bottom-left,.hero .bottom-right{width:32vw}.garland{display:none}}
+@media(prefers-reduced-motion:reduce){.scene>.flowers{transform:none;will-change:auto}.garland,.hero .corner{animation:none}.petals{display:none}}
+
+/* Version 8: pause the original hero animations until the fabric starts opening. */
+.intro-pending:not(.intro-names) .hero :is(.groom-name,.weds,.bride-name,.hero-kicker,.hero-intro,.hero-caption,.scroll-link,.corner){animation-play-state:paused}
+.intro-pending:not(.intro-names) .hero .petals i{animation-play-state:paused}
