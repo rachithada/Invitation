@@ -65,35 +65,35 @@
 @media(max-width:340px){.celebration-grid{grid-template-columns:1fr}.celebration-card{padding:18px 12px}.celebration-card h3{font-size:1.6rem}}
 @media(prefers-reduced-motion:reduce){.animated .card-shell.reveal,.animated .card-shell.reveal.visible,.celebration-card{opacity:1;transform:none;will-change:auto}}
 
-/* Final scene only: repeatable, mobile-first magical portrait. */
-.magic-prompt{display:flex;flex-direction:column;align-items:center;gap:2px;margin:10px 0 0;max-width:100%;color:#A94C6D}
-.magic-trigger{border:0;background:transparent;color:inherit;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:8px 10px;border-radius:10px}
-.magic-instruction{font:500 clamp(1.25rem,5.3vw,1.7rem)/1.2 var(--serif);font-style:italic}
-.magic-phone{display:inline-flex;flex-shrink:0;transform-origin:center;animation:magic-shake-hint 2.8s ease-in-out infinite}
-.magic-spark{font-size:1.5rem;color:#D0648A;animation:magic-twinkle 2.8s ease-in-out infinite}
-.magic-hint{font:400 .68rem/1.4 var(--sans);letter-spacing:.08em;color:#A94C6D}
-@keyframes magic-shake-hint{0%,63%,100%{transform:rotate(0)}70%,84%{transform:rotate(-13deg)}77%,91%{transform:rotate(13deg)}}
-@keyframes magic-twinkle{0%,100%{opacity:.45}50%{opacity:1}}
-.wedding-magic-active .music-control{visibility:hidden}
-.wedding-magic-active .ending-scene .scene-inner,.wedding-magic-active .ending-scene>.flowers,.wedding-magic-active .ending-scene>.petals{opacity:0;transition:opacity .45s ease}
-.magic-overlay{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;width:100%;height:100%;height:100dvh;background:#FFF5F7;overflow:hidden;overscroll-behavior:contain;touch-action:none;outline:none;isolation:isolate}
-.magic-frame{position:relative;width:100%;height:100%;max-width:min(100%,65dvh);overflow:hidden;isolation:isolate;background:#FFF5F7}
-.magic-art{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1);animation:magic-portrait-zoom 12s ease-out both}
-.magic-name{position:absolute;z-index:2;font:400 clamp(3.6rem,16vw,7rem)/1.04 var(--script);letter-spacing:-.035em;color:#713C56;filter:drop-shadow(0 1px 2px #FFFDF6);text-shadow:0 0 14px #FFFCF9,0 0 6px #FFF8F4;pointer-events:none;max-width:90%;white-space:nowrap;animation:magic-name-in 1.15s .25s both}
-.magic-groom{top:max(5%,calc(env(safe-area-inset-top) + 10px));left:6%}
-.magic-bride{bottom:max(4%,calc(env(safe-area-inset-bottom) + 10px));right:6%;font-size:clamp(4.2rem,19vw,8rem);animation-delay:.4s}
-.magic-entering{animation:magic-overlay-in 1.2s cubic-bezier(.2,.7,.2,1) both}
-.magic-showing{opacity:1}
-.magic-leaving{animation:magic-overlay-out .85s ease-in-out both}
-.magic-particles{position:absolute;inset:0;pointer-events:none;z-index:4}
-.magic-particles i{position:absolute;left:var(--x);top:var(--y);font:400 1.75rem var(--serif);color:#FFFDF1;text-shadow:0 0 12px #F4A9BC;opacity:0;animation:magic-particle 1.05s var(--delay) ease-out both}
-@keyframes magic-overlay-in{0%{opacity:0}30%{opacity:.5}100%{opacity:1}}
-@keyframes magic-overlay-out{from{opacity:1}to{opacity:0}}
-@keyframes magic-portrait-zoom{from{transform:scale(1.035)}to{transform:scale(1)}}
-@keyframes magic-name-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
-@keyframes magic-particle{0%{opacity:0;transform:translateY(18px) scale(.5)}40%{opacity:.95}100%{opacity:0;transform:translateY(-36px) scale(1.3)}}
-/* Keep the original ending visible under the outgoing portrait, for a seamless return. */
-.wedding-magic-active:has(.magic-leaving) .ending-scene .scene-inner,.wedding-magic-active:has(.magic-leaving) .ending-scene>.flowers,.wedding-magic-active:has(.magic-leaving) .ending-scene>.petals{opacity:1}
-@media(max-width:700px) and (orientation:portrait){.magic-frame{max-width:none}}
-@media(min-width:701px),(orientation:landscape){.magic-name{font-size:min(9dvh,6.5rem)}.magic-bride{font-size:min(11dvh,7.5rem)}}
-@media(prefers-reduced-motion:reduce){.magic-phone,.magic-spark,.magic-art,.magic-name,.magic-entering,.magic-leaving{animation:none!important}.magic-particles{display:none}}
+/* Version 6: richer, still-light Peony Pink stationery palette. */
+:root{background:#FBE7ED;--paper:#FBE7ED;--accent:#A84266;color:#5A2E3E}
+html,body{background:#FBE7ED}
+.hero{--paper:#FBE7ED;--accent:#A84266}
+.hero-frame{border-color:#DB91AB}
+.hero-frame:after{border-color:#E8B6C8}
+.name{color:#B84D75}
+.weds{color:#A4496A}
+.hero-caption,.hero-intro{color:#8B415F}
+.couple-scene{--paper:#F9DDE7;--accent:#A43D63}
+.couple-picture{width:min(365px,84vw);margin:4px auto 10px}
+.ganesh-art{height:auto;aspect-ratio:3/4;object-fit:contain;filter:drop-shadow(0 5px 12px #A94C6D12)}
+.date-block{--accent:#A43D63;border-color:#DCA0B5}
+.date-theatre{background:#FFF6F8;border-color:#DD94AD;box-shadow:0 9px 28px #9F3C6122}
+.invitation-button{background:#F3B9CC;border-color:#BD6486;color:#68283F;box-shadow:0 5px 15px #A94C6D18}
+.invitation-button:hover{background:#EEA8BE}
+.celebrations-scene{--paper:#FBE7ED;--accent:#A43D63}
+.celebration-card{border-color:#D99AB188;box-shadow:0 7px 17px #8E315218;border-radius:15px 15px 8px 8px}
+.celebration-card::before,.celebration-card::after{background:#D99AB199}
+.celebration-card h3{color:#963657}
+.celebration-card .event-subtitle{color:#913C5D}
+.peach{--paper:#FDEAE5;--accent:#A95264}
+.ivory{--paper:#FFF4F5;--accent:#A43D63}
+.yellow{--paper:#FFF2E8;--accent:#A45859}
+.green{--paper:#F8E9E9;--accent:#A43D63}
+.blue{--paper:#F6E5F0;--accent:#A43D63}
+.rose{--paper:#F8D4E0;--accent:#A43D63}
+.countdown-scene{--paper:#F8DBE5;--accent:#A43D63}
+.venue-scene{--paper:#FBE5EC;--accent:#A43D63}
+.ending-scene{--paper:#F9DFE8;--accent:#A43D63}
+.music-control{background:#FFF3F6ef;border-color:#D99AB1}
+@media(max-width:700px){.couple-picture{width:min(320px,83vw);margin:3px auto 8px}.celebration-card{border-radius:13px 13px 7px 7px}}
