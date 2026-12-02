@@ -154,3 +154,15 @@ html,body{background:#FBE7ED}
 .ending-venue .venue-directions{margin-top:7px;min-height:44px;padding:10px 22px;letter-spacing:.08em}
 @keyframes venue-pin-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.ending-venue .venue-pin{animation:none}}
+
+.developer-signature {
+    font-family: var(--script);
+    font-size: 25px;
+    font-weight: 600;
+    color: #e02f14;
+    opacity: 0.75;
+    letter-spacing: 0.5px;
+    margin: 20px 0 0;
+    text-align: center;
+    user-select: none;
+}

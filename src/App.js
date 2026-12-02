@@ -1025,6 +1025,11 @@ class App extends React.Component {
                             },
 
                             'Back to the beginning ↑'
+                        ),
+                        h(
+                            'p',
+                            {className: 'developer-signature'},
+                            'Rachit Hada'
                         )
                     )
                 )
